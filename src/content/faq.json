@@ -1,0 +1,54 @@
+[
+  {
+    "id": "delivery",
+    "q": {
+      "mr": "तुम्ही घरपोच देता का?",
+      "hi": "क्या आप घर पर पहुँचाते हैं?",
+      "en": "Do you deliver?"
+    },
+    "a": {
+      "mr": "सध्या नाही. भाजी आमच्या दुकानावर मिळते. मोठ्या ऑर्डरसाठी आधी कळवा, आपण वेळ ठरवू.",
+      "hi": "अभी नहीं। सब्ज़ी हमारी दुकान पर मिलती है। बड़े ऑर्डर के लिए पहले बताएँ, हम समय तय कर लेंगे।",
+      "en": "Not yet. You can buy at our stall. For bulk orders, tell us in advance and we will agree a time."
+    }
+  },
+  {
+    "id": "today",
+    "q": {
+      "mr": "आज कोणती भाजी आहे हे कसे कळेल?",
+      "hi": "आज कौन-सी सब्ज़ी है, कैसे पता चलेगा?",
+      "en": "How do I know what is in today?"
+    },
+    "a": {
+      "mr": "\"आजची ताजी भाजी\" पानावर रोजची यादी असते. ती कधी बदलली याची तारीखही तिथे दिसते.",
+      "hi": "\"आज की ताज़ी सब्ज़ी\" पेज पर रोज़ की सूची होती है। वह कब बदली, उसकी तारीख भी वहीं दिखती है।",
+      "en": "The Fresh today page has the day's list, with the date it was last updated."
+    }
+  },
+  {
+    "id": "price",
+    "q": {
+      "mr": "भाव किती आहेत?",
+      "hi": "भाव कितने हैं?",
+      "en": "What are the prices?"
+    },
+    "a": {
+      "mr": "भाजीचे भाव रोज बदलतात. आजचा भाव दुकानावर किंवा फोनवर विचारा.",
+      "hi": "सब्ज़ी के भाव रोज़ बदलते हैं। आज का भाव दुकान पर या फ़ोन पर पूछें।",
+      "en": "Vegetable prices change every day. Ask for today's rate at the stall or on the phone."
+    }
+  },
+  {
+    "id": "bulk",
+    "q": {
+      "mr": "हॉटेल किंवा लग्नासाठी मोठी ऑर्डर देता येईल का?",
+      "hi": "होटल या शादी के लिए बड़ा ऑर्डर दे सकते हैं?",
+      "en": "Can I order in bulk for a hotel or wedding?"
+    },
+    "a": {
+      "mr": "हो. \"मोठी ऑर्डर\" पानावर फॉर्म भरा. तो WhatsApp संदेश म्हणून आमच्याकडे येतो आणि आम्ही भाव व उपलब्धता कळवतो.",
+      "hi": "हाँ। \"बड़ा ऑर्डर\" पेज पर फ़ॉर्म भरें। वह WhatsApp संदेश बनकर हम तक आता है और हम भाव व उपलब्धता बताते हैं।",
+      "en": "Yes. Fill in the form on the Bulk orders page. It comes to us as a WhatsApp message and we reply with prices and availability."
+    }
+  }
+]
