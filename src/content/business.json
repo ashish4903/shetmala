@@ -1,0 +1,48 @@
+{
+  "placeholder": true,
+  "siteUrl": "https://shetmala.vercel.app",
+  "name": {
+    "mr": "शेतमाळा",
+    "hi": "शेतमाळा",
+    "en": "Shetmala"
+  },
+  "tagline": {
+    "mr": "शेतातली ताजी भाजी, रोज",
+    "hi": "खेत की ताज़ी सब्ज़ी, रोज़",
+    "en": "Fresh from the field, every day"
+  },
+  "owner": {
+    "mr": "",
+    "hi": "",
+    "en": ""
+  },
+  "phone": "",
+  "whatsapp": "",
+  "address": {
+    "mr": "मु. पो. कुर्ली, ता. घाटंजी, जि. यवतमाळ, महाराष्ट्र ४४५३०६",
+    "hi": "मु. पो. कुर्ली, तह. घाटंजी, ज़ि. यवतमाल, महाराष्ट्र 445306",
+    "en": "At Post Kurli, Tq. Ghatanji, Dist. Yavatmal, Maharashtra 445306"
+  },
+  "locality": "Kurli",
+  "region": "Maharashtra",
+  "postalCode": "445306",
+  "mapsQuery": "Kurli, Ghatanji, Yavatmal",
+  "days": {
+    "mr": "",
+    "hi": "",
+    "en": ""
+  },
+  "hours": {
+    "mr": "",
+    "hi": "",
+    "en": ""
+  },
+  "social": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "google": {
+    "reviewUrl": "",
+    "profileUrl": ""
+  }
+}

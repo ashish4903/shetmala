@@ -1,0 +1,34 @@
+[
+  {
+    "id": "leafy",
+    "name": {
+      "mr": "पालेभाज्या",
+      "hi": "पत्तेदार सब्ज़ियाँ",
+      "en": "Leafy greens"
+    }
+  },
+  {
+    "id": "vegetables",
+    "name": {
+      "mr": "फळभाज्या",
+      "hi": "सब्ज़ियाँ",
+      "en": "Vegetables"
+    }
+  },
+  {
+    "id": "roots",
+    "name": {
+      "mr": "कंदमुळे, कांदा-बटाटा",
+      "hi": "कंद, प्याज़-आलू",
+      "en": "Roots, onion and potato"
+    }
+  },
+  {
+    "id": "fruits",
+    "name": {
+      "mr": "फळे",
+      "hi": "फल",
+      "en": "Fruits"
+    }
+  }
+]
